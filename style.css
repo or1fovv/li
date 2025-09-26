@@ -1,0 +1,43 @@
+body {
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    input, button {
+      border-radius: 20px;
+      padding: 10px 15px;
+      border: none;
+      outline: none;
+      margin: 5px;
+    }
+    input {
+      width: 120px;
+      text-align: center;
+    }
+    button {
+      background: #333;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .counter {
+      margin: 20px auto;
+      padding: 20px;
+      background: #222;
+      width: 220px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      font-size: 24px;
+    }
+    .color-box {
+      width: 40px;
+      height: 25px;
+      border: 2px solid white;
+      display: inline-block;
+      cursor: pointer;
+      vertical-align: middle;
+    }
